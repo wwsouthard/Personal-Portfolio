@@ -10,12 +10,4 @@ import { Project } from '../../models/project.model';
 })
 export class ProjectCardComponent {
   @Input({ required: true }) project!: Project;
-
-  isPlaceholder(url: string | undefined): boolean {
-    return !url || url === '#';
-  }
-
-  onPlaceholderClick(event: Event): void {
-    event.preventDefault();
-  }
 }

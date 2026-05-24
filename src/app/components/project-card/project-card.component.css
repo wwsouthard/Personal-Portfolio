@@ -95,14 +95,3 @@
   color: #fff;
   background-color: var(--color-primary);
 }
-
-.project-link.link-placeholder {
-  color: var(--color-text-muted);
-  border-color: var(--color-border);
-  cursor: default;
-}
-
-.project-link.link-placeholder:hover {
-  color: var(--color-text-muted);
-  background-color: transparent;
-}

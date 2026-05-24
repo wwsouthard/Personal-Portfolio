@@ -25,7 +25,7 @@ export class ProjectService {
       technologies: ['Node.js', 'Express', 'JavaScript', 'REST API', 'Jest'],
       whatILearned:
         'API routing, endpoint structure, HTTP methods, testing, and backend organization.',
-      repoUrl: '#',
+      repoUrl: 'https://github.com/wwsouthard/web-420',
     },
     {
       id: 3,
@@ -35,7 +35,7 @@ export class ProjectService {
       technologies: ['MongoDB', 'Mongosh', 'JSON', 'NoSQL'],
       whatILearned:
         'Document modeling, CRUD operations, projections, aggregation pipelines, and database design.',
-      repoUrl: '#',
+      repoUrl: 'https://github.com/wwsouthard/web-335',
     },
     {
       id: 4,
@@ -45,7 +45,7 @@ export class ProjectService {
       technologies: ['JavaScript', 'HTML', 'CSS'],
       whatILearned:
         'Variables, functions, loops, conditionals, events, forms, and debugging.',
-      repoUrl: '#',
+      repoUrl: 'https://github.com/wwsouthard/web-330',
     },
     {
       id: 5,
@@ -61,7 +61,7 @@ export class ProjectService {
       ],
       whatILearned:
         'Component-based architecture, data binding, routing, forms, service patterns, and unit testing.',
-      repoUrl: '#',
+      repoUrl: 'https://github.com/wwsouthard/web-425',
     },
     {
       id: 6,
@@ -71,7 +71,6 @@ export class ProjectService {
       technologies: ['GitHub Actions', 'YAML', 'CI/CD', 'DevOps', 'AI-assisted tools'],
       whatILearned:
         'Workflow design, automation, quality gates, secure deployment practices, and responsible AI use.',
-      repoUrl: '#',
     },
   ];
 

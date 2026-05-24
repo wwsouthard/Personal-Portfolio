@@ -13,16 +13,16 @@
     <p>{{ project.whatILearned }}</p>
   </div>
 
-  <div class="project-links">
-    <a
-      [href]="project.repoUrl || '#'"
-      class="project-link"
-      [class.link-placeholder]="isPlaceholder(project.repoUrl)"
-      target="_blank"
-      rel="noopener noreferrer"
-      (click)="isPlaceholder(project.repoUrl) && onPlaceholderClick($event)"
-    >
-      GitHub
-    </a>
-  </div>
+  @if (project.repoUrl) {
+    <div class="project-links">
+      <a
+        [href]="project.repoUrl"
+        class="project-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+    </div>
+  }
 </article>
