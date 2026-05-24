@@ -6,7 +6,7 @@ import { ResumeExperience } from '../models/resume-experience.model';
   providedIn: 'root',
 })
 export class ResumeService {
-  readonly resumePdfPath = '/will-southard-resume-2026.pdf';
+  readonly resumePdfPath = 'will-southard-resume-2026.pdf';
 
   readonly professionalSummary =
     'Results-driven engineering and operations leader with progressive experience across solutions engineering, pre-sales design, construction coordination, and field operations. Proven track record of leading cross-functional initiatives, improving engineering processes, supporting sales readiness, and aligning technical solutions to customer and business needs. Recognized for strong operational leadership, technical depth, customer focus, and the ability to collaborate effectively across Sales, Construction, Network Engineering, and Process Management. Currently expanding expertise in web development to build practical, user-focused applications that complement a career built on engineering leadership and operational excellence.';

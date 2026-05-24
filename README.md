@@ -14,6 +14,18 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
+## Deploy to GitHub Pages
+
+This site is hosted at `https://wwsouthard.github.io/portfolio/`, so production builds use `baseHref: /portfolio/`.
+
+Redeploy after changes:
+
+```bash
+npm run deploy:ghpages
+```
+
+Static files (profile image, resume PDF) must use paths **without** a leading `/` so they resolve under the repo subpath.
+
 ## Running unit tests
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
