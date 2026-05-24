@@ -1,0 +1,12 @@
+<nav class="navbar" aria-label="Main navigation">
+  <a routerLink="/home" class="navbar-brand">Will Southard</a>
+  <ul class="nav-links">
+    @for (link of navLinks; track link.path) {
+      <li>
+        <a [routerLink]="link.path" routerLinkActive="active">
+          {{ link.label }}
+        </a>
+      </li>
+    }
+  </ul>
+</nav>

@@ -1,0 +1,15 @@
+.not-found-page {
+  text-align: center;
+  padding-top: 4rem;
+}
+
+.not-found-page h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+.not-found-page .lead {
+  margin-bottom: 2rem;
+  color: var(--color-text-muted);
+}

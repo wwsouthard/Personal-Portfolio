@@ -1,0 +1,55 @@
+<section class="page resume-page">
+  <header class="resume-header">
+    <h1>Resume</h1>
+    <p class="page-intro">
+      Engineering leader with 15+ years in telecommunications, now building web development
+      skills to create practical, user-focused applications.
+    </p>
+    <p class="resume-contact">Lewisville, TX</p>
+  </header>
+
+  <section class="resume-section" aria-labelledby="summary-heading">
+    <h2 id="summary-heading">Professional Summary</h2>
+    <p class="summary-text">{{ professionalSummary }}</p>
+  </section>
+
+  <section class="resume-section" aria-labelledby="competencies-heading">
+    <h2 id="competencies-heading">Core Competencies</h2>
+    <ul class="competency-list">
+      @for (competency of coreCompetencies; track competency) {
+        <li>{{ competency }}</li>
+      }
+    </ul>
+  </section>
+
+  <section class="resume-section" aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Professional Experience</h2>
+    @for (role of experience; track role.title + role.dates) {
+      <article class="resume-item">
+        <div class="resume-item-header">
+          <h3>{{ role.title }}</h3>
+          <p class="meta">{{ role.company }} · {{ role.dates }}</p>
+        </div>
+        <ul>
+          @for (highlight of role.highlights; track highlight) {
+            <li>{{ highlight }}</li>
+          }
+        </ul>
+      </article>
+    }
+  </section>
+
+  <section class="resume-section download-section" aria-labelledby="download-heading">
+    <h2 id="download-heading">Download Resume</h2>
+    <p>
+      Download a PDF copy of my full resume for offline viewing or sharing with employers.
+    </p>
+    <a
+      class="btn btn-primary"
+      [href]="resumePdfPath"
+      download="will-southard-resume-2026.pdf"
+    >
+      Download PDF Resume
+    </a>
+  </section>
+</section>

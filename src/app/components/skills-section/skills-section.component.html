@@ -1,0 +1,12 @@
+<div class="skills-section">
+  @for (category of categories; track category.name) {
+    <div class="skill-category">
+      <h3>{{ category.name }}</h3>
+      <ul class="skill-list">
+        @for (skill of category.skills; track skill) {
+          <li>{{ skill }}</li>
+        }
+      </ul>
+    </div>
+  }
+</div>

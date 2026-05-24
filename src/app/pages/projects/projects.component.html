@@ -1,0 +1,14 @@
+<section class="page projects-page">
+  <h1>Projects</h1>
+  <p class="page-intro">
+    These projects reflect both technical coursework from my Web Development program and
+    applied problem-solving across front-end, back-end, database, and DevOps topics. Each
+    card highlights the tools I used and what I took away from the work.
+  </p>
+
+  <div class="projects-grid">
+    @for (project of projects; track project.id) {
+      <app-project-card [project]="project" />
+    }
+  </div>
+</section>
